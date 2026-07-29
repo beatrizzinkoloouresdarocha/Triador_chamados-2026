@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TICK-001",
+    "remetente": "cliente1@email.com",
+    "mensagem": "Não estou conseguindo acessar minha conta. O sistema dá erro de senha incorreta."
+  },
+  {
+    "id": "TICK-002",
+    "remetente": "empresa_x@email.com",
+    "mensagem": "Quero solicitar o cancelamento imediato do meu plano. Cobraram valor acima do contratado!"
+  },
+  {
+    "id": "TICK-003",
+    "remetente": "suporte@parceiro.com",
+    "mensagem": "Gostaria de saber se vocês oferecem desconto para planos corporativos com 50 licenças."
+  },
+  {
+    "id": "TICK-004",
+    "remetente": "maria@email.com",
+    "mensagem": "Apenas para agradecer ao suporte pelo ótimo atendimento de ontem."
+  }
+]
