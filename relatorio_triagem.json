@@ -1,0 +1,30 @@
+[
+  {
+    "id": "TICK-001",
+    "remetente": "cliente1@email.com",
+    "categoria": "Suporte Técnico",
+    "urgencia": "Médio",
+    "resumo": "Problema técnico de acesso à conta reportado pelo usuário."
+  },
+  {
+    "id": "TICK-002",
+    "remetente": "empresa_x@email.com",
+    "categoria": "Cancelamento",
+    "urgencia": "Alto",
+    "resumo": "Cliente insatisfeito solicitando cancelamento e contestando cobrança."
+  },
+  {
+    "id": "TICK-003",
+    "remetente": "suporte@parceiro.com",
+    "categoria": "Vendas",
+    "urgencia": "Médio",
+    "resumo": "Interesse em planos corporativos e negociação de desconto."
+  },
+  {
+    "id": "TICK-004",
+    "remetente": "maria@email.com",
+    "categoria": "Suporte Técnico",
+    "urgencia": "Baixo",
+    "resumo": "Agradecimento e feedback positivo sobre o atendimento."
+  }
+]
